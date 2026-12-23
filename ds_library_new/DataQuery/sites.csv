@@ -1,0 +1,84 @@
+SiteId,Name,Table_Type,TableName,project_name
+1,Envision_Makati,consumption,PowerplantR,Envision
+2,Envision_Dummy,consumption,OfficeMeter,Envision
+4,Envision-Solar-Dev,consumption,OfficeMeter,Solar-dev
+4,Envision-Solar-Dev,generation,PowerplantSolar,Solar-dev
+5,BSM,consumption,Envision_BSM_Data,BSM
+6,Envision-Grid-Dev,consumption,PowerplantR,Solar-dev
+7,Main Facility,consumption,LandmarkAlabangGrid,LANDMARK
+7,Annex Facility,generation,LandmarkAlabangSolar,LANDMARK
+8,Shopwise,consumption,ShopwiseGrid,Shopwise
+8,Shopwise,generation,ShopwiseSolar,Shopwise
+9,FPSC,consumption,FlowMeter,FPSC
+10,Molex,consumption,MolexData,FPSC
+11,Gaisano,consumption,GaisanoEDMI,Gaisano
+11,Gaisano,generation,GaisanoPyra,Gaisano
+13,CPAVI Bldg 1,consumption,CenturyTunaGrid,CPAVI
+13,CPAVI Bldg 1,generation,CPAVI_Solar,CPAVI
+14,CPAVI,consumption,CPAVI_Summary,CPAVI
+15,CPAVI Bldg 2,consumption,CPAVI2_Grid,CPAVI
+15,CPAVI Bldg 2,generation,CPAVI_Solar,CPAVI
+16,CPFI,consumption,CPFI_Summary,CPFI
+17,PANDA,consumption,CPFI_Grid,CPFI
+17,PANDA,generation,CPFI_Solar,CPFI
+18,GTC,consumption,CPFI_Grid,CPFI
+18,GTC,generation,CPFI_Solar,CPFI
+19,Eagle 2,consumption,CenturyTunaGrid,CPAVI
+19,Eagle 2,generation,CPAVI_Solar,CPAVI
+21,TUNA,consumption,CPFI_Grid,CPFI
+21,TUNA,generation,CPFI_Solar,CPFI
+22,LION,consumption,CPFI_Grid,CPFI
+22,LION,generation,CPFI_Solar,CPFI
+23,EAGLE,consumption,CPFI_Grid,CPFI
+23,EAGLE,generation,CPFI_Solar,CPFI
+24,PANDA to CPAVI,generation,CPAVI_Solar,CPFI
+25,CPAVI 1,consumption,CenturyTunaGrid,CPFI
+25,CPAVI 1,generation,CPAVI_Solar,CPFI
+26,CPAVI 2,consumption,CPAVI2_Grid,CPFI
+26,CPAVI 2,generation,CPAVI_Solar,CPFI
+27,Pitabunan,generation,GlobeData,Globe
+28,ITC,consumption,ITC,ITC
+29,AGUILA,consumption,APX,APX
+30,REGULUS,consumption,APX,APX
+31,GPO,consumption,ITC,GPO
+32,Ambros,consumption,ITC,Ambros
+33,Micronesia,consumption,ITC,Micronesia
+34,Power Plant Mall,consumption,Rockwell_EV_Meters,Rockwell
+35,TALAMBAN,consumption,APX,APX
+36,FRESH FOODS,consumption,APX,APX
+37,LIMA EXCHANGE,consumption,APX,APX
+38,MEAT MASTERS,consumption,APX,APX
+39,ISM,consumption,ISM,ISM
+40,EV Test Site,consumption,Rockwell_EV_Meters,EV Test
+41,Mill,consumption,Solenergy_EV_Meters,Solenergy
+42,OUTLETS,consumption,APX,APX
+43,PPT EO-EVCS,consumption,PPT_EV_Meters,Pacific Plaza Towers
+44,1 Proscenium,consumption,Rockwell_EV_Meters,Rockwell
+45,8 Rockwell,consumption,Rockwell_EV_Meters,Rockwell
+46,RBC - Sheridan,consumption,Rockwell_EV_Meters,Rockwell
+47,RBC - Ortigas,consumption,Rockwell_EV_Meters,Rockwell
+48,TIPCO shipping warehouse 3,consumption,Solenergy_EV_Meters,Solenergy
+51,Santolan Town Plaza,consumption,Rockwell_EV_Meters,Rockwell
+52,Pacific Plaza Towers,consumption,PPT_EV_Meters,PPT
+53,The Grove,consumption,Rockwell_EV_Meters,Rockwell
+54,Trinoma,consumption,LMK,LMK
+55,Artico,consumption,ARTICO,Artico
+56,Feedmill,consumption,APX,APX
+57,Angeles,consumption,ROBINSONS,Robinsons
+58,Alabang,consumption,LMK,LMK
+59,Head Office,consumption,SBC,Security Bank
+60,Starmills,consumption,ROBINSONS,Robinsons
+61,Engkanto Brewery,consumption,APX,APX
+62,The Pods,consumption,APX,APX
+63,Lima Tower One,consumption,APX,APX
+64,Mega Packaging,consumption,MMP,Mega and Macro Packaging
+65,Macro Industrial,consumption,MMP,Mega and Macro Packaging
+66,BF3,consumption,APX,APX
+67,The Proscenium Residences,consumption,Rockwell_EV_Meters,Rockwell
+68,Rizal Tower,consumption,RRTCC,RRTCC
+69,ARYA,consumption,ARYA_EV_Meters,Arthaland
+70,Makati,consumption,LMK,LMK
+71,Sumosys,consumption,SUMOSYS,SUMOSYS
+72,BLC,consumption,DSV,DSV
+73,Warehouse 5,consumption,DSV,DSV
+74,BTS,consumption,DSV,DSV
