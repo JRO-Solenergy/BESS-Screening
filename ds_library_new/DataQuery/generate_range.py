@@ -33,7 +33,8 @@ if __name__ == '__main__':
         if df["Datetime"].nunique() < 288 * 7:  # less than ~1 week of 5-min data
             print(f"skipping site {site_id}: {len(df)} rows")
             continue
-        pcs_sizes = np.arange(10, 500, 10)
+        resolution = 105
+        pcs_sizes = np.arange(resolution, 600, resolution)
         output_dict = {
             "pcs_size": [],
             "min": [],
